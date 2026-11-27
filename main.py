@@ -13,7 +13,7 @@ weapon construction or operational instructions are represented.
 # ============================================================
 # 1) BOT TOKEN — paste your Bale bot token between the quotes
 # ============================================================
-BOT_TOKEN = "PASTE_YOUR_BALE_BOT_TOKEN_HERE"
+BOT_TOKEN = "152004939:-yVJrAHZWHVeopSTZUUltAAIkdjE3f7qNm8"
 
 # ============================================================
 # 2) GAME CONFIGURATION
